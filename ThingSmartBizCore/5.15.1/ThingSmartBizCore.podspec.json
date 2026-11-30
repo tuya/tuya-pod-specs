@@ -1,0 +1,85 @@
+{
+  "name": "ThingSmartBizCore",
+  "version": "5.15.1",
+  "summary": "A short description of TuyaSmartBizCore.",
+  "homepage": "https://github.com/tuya",
+  "license": "none",
+  "authors": {
+    "TuyaInc": "https://developer.tuya.com/"
+  },
+  "source": {
+    "http": "https://images.tuyacn.com/smart/app/package/pods/ios/ThingSmartBizCore-5.15.1-cd998e.zip",
+    "type": "zip",
+    "sha1": "8c596bdad10af19ec677d319d84274fd58ace726"
+  },
+  "platforms": {
+    "ios": "11.0"
+  },
+  "resources": [
+    "ThingSmartBizCore/Assets/bizbundle_custom.json",
+    "ThingSmartBizCore/Assets/ThingSmartBizCore.bundle"
+  ],
+  "dependencies": {
+    "ThingModuleManager": [
+
+    ],
+    "ThingModuleServices": [
+
+    ],
+    "ThingOEMConfig": [
+
+    ],
+    "ThingConfigHub": [
+
+    ],
+    "ThingFoundationKit": [
+
+    ],
+    "ThingSmartBusinessLibrary": [
+
+    ],
+    "ThingSmartBaseKit": [
+
+    ],
+    "ThingNavigationController": [
+
+    ],
+    "ThingThemeModule": [
+
+    ],
+    "ThingKVStorageCoreLibrary": [
+
+    ],
+    "ThingKVStorageService": [
+
+    ],
+    "ThingLanguageManager": [
+
+    ],
+    "ThingLanguageEscape": [
+
+    ],
+    "ThingLanguageGroupInterface": [
+
+    ],
+    "ThingLanguageDynamicBiz": [
+
+    ],
+    "TRCTResourceManager": [
+
+    ],
+    "ThingUIKit": [
+
+    ],
+    "ThingCache": [
+
+    ]
+  },
+  "preserve_paths": [
+
+  ],
+  "vendored_frameworks": [
+    "ThingSmartBizCore.xcframework"
+  ],
+  "cocoapods_version": ">= 1.10"
+}
