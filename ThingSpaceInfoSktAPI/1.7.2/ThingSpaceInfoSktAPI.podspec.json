@@ -1,0 +1,30 @@
+{
+  "name": "ThingSpaceInfoSktAPI",
+  "version": "1.7.2",
+  "summary": "全屋数据装载接口组件",
+  "homepage": "https://github.com/tuya",
+  "license": "none",
+  "authors": {
+    "TuyaInc": "https://developer.tuya.com/"
+  },
+  "source": {
+    "http": "https://images.tuyacn.com/smart/app/package/pods/ios/ThingSpaceInfoSktAPI-1.7.2-df1451.zip",
+    "type": "zip",
+    "sha1": "9847b5c58a36b02d230cfc91b809b3aba002e035"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "dependencies": {
+    "ThingMachRegister": [
+
+    ]
+  },
+  "preserve_paths": [
+
+  ],
+  "vendored_frameworks": [
+    "ThingSpaceInfoSktAPI.xcframework"
+  ],
+  "cocoapods_version": ">= 1.10"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "ThingSmartSceneDefaultUISkin",
+  "version": "7.11.0-v711.1",
+  "summary": "Smart scene default Skin",
+  "homepage": "https://github.com/tuya",
+  "license": "none",
+  "authors": {
+    "TuyaInc": "https://developer.tuya.com/"
+  },
+  "source": {
+    "http": "https://images.tuyacn.com/smart/app/package/pods/ios/ThingSmartSceneDefaultUISkin-7.11.0-v711.1-3f018d.zip",
+    "type": "zip",
+    "sha1": "96d103188d3c3bbedbe12f26a068b3bc39a2f571"
+  },
+  "platforms": {
+    "ios": "11.0"
+  },
+  "resource_bundles": {
+    "ThingSmartSceneDefaultUISkin": [
+      "ThingSmartSceneDefaultUISkin/Assets/*"
+    ]
+  },
+  "prefix_header_file": "ThingSmartSceneDefaultUISkin/Classes/PrefixHeader.pch",
+  "dependencies": {
+    "ThingSmartSceneBizKit": [
+
+    ],
+    "Masonry": [
+
+    ],
+    "ThingCommonUI": [
+
+    ],
+    "ThingEncryptImage": [
+
+    ],
+    "ThingNavigationController": [
+
+    ],
+    "ThingUIKit": [
+
+    ],
+    "ThingFoundationKit": [
+
+    ],
+    "ThingSmartBusinessLibrary": [
+
+    ],
+    "ThingTabPagingView": [
+
+    ],
+    "ThingAnimationKit": [
+
+    ],
+    "ThingUrlPredefined": [
+
+    ],
+    "ThingSmartSecurityModuleService": [
+
+    ],
+    "ThingSmartEventPredefined": [
+
+    ],
+    "ThingSmartEventPredefined_Public": [
+
+    ],
+    "ThingOEMConfig": [
+
+    ],
+    "ThingSmartDeviceCoreKit": [
+
+    ],
+    "ThingHybridContainer": [
+
+    ],
+    "ThingModuleManager": [
+
+    ],
+    "ThingModuleServices": [
+
+    ],
+    "ThingRealClass": [
+
+    ],
+    "ThingSpaceInfoSktAPI": [
+
+    ],
+    "ThingSceneListPlugAPI": [
+
+    ],
+    "ThingDIYHomeInterface": [
+
+    ],
+    "ThingSmartSceneKit": [
+
+    ],
+    "ThingSmartSceneCoreKit": [
+
+    ],
+    "ThingSmartFamilyBizKit": [
+
+    ],
+    "ThingRoomManagerInterface": [
+
+    ],
+    "GodzillaMiniOpenAPI": [
+
+    ],
+    "GodzillaMiniIService": [
+
+    ],
+    "ThingPanelDynamicContainerAPI": [
+
+    ],
+    "ThingAIRecomModuleAPI": [
+
+    ],
+    "ThingSpatialModuleAPI": [
+
+    ]
+  },
+  "preserve_paths": [
+
+  ],
+  "vendored_frameworks": [
+    "ThingSmartSceneDefaultUISkin.xcframework"
+  ],
+  "cocoapods_version": ">= 1.10"
+}
