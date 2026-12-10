@@ -1,0 +1,45 @@
+{
+  "name": "TUNIWearKit",
+  "version": "3.4.4",
+  "summary": "涂鸦TTT(Tuya Tied Things ) group 插件集合",
+  "homepage": "https://github.com/tuya",
+  "license": "none",
+  "authors": {
+    "TuyaInc": "https://developer.tuya.com/"
+  },
+  "platforms": {
+    "ios": "14.0"
+  },
+  "source": {
+    "http": "https://images.tuyacn.com/smart/app/package/pods/ios/TUNIWearKit-3.4.4-674707.zip",
+    "type": "zip",
+    "sha1": "a6d7df201059457524474daf43b1407db6e17269"
+  },
+  "resource_bundles": {
+    "TUNIWearKit": [
+      "ios/TUNIWearKit/Assets/*"
+    ]
+  },
+  "dependencies": {
+    "TUniAudioDetectManager": [
+      "7.11.12"
+    ],
+    "TUNIQQMusicManager": [
+      "1.1.13"
+    ],
+    "TUNIWatchManager": [
+      "1.3.11"
+    ]
+  },
+  "user_target_xcconfig": {
+    "CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES": "YES"
+  },
+  "pod_target_xcconfig": {
+    "CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES": "YES",
+    "DEFINES_MODULE": "YES"
+  },
+  "vendored_frameworks": [
+    "TUNIWearKit.xcframework"
+  ],
+  "cocoapods_version": ">= 1.10"
+}
